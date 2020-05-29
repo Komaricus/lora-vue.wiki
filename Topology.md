@@ -1,5 +1,3 @@
-# Topology
-
 Firstly, you need to know how to build your network topology. There are three type of topology components:
 * Hosts
 * Switches
